@@ -4,6 +4,7 @@ Canonical shared dark maker footer for Jay Hilwig projects.
 
 ## Current projects
 
+- LifeSigns — https://lifesigns.app/
 - VantSide — https://vantside.com
 - Tabum — https://tabum.org
 - White House War — https://whitehousewar-production.up.railway.app/

@@ -1,5 +1,6 @@
 (() => {
   const PROJECTS = [
+    { id: "lifesigns", name: "LifeSigns", category: "INDEPENDENT LIVING", url: "https://lifesigns.app/" },
     { id: "vantside", name: "VantSide", category: "AI / INTERVIEW PREP", url: "https://vantside.com" },
     { id: "tabum", name: "Tabum", category: "AI / NEWS", url: "https://tabum.org" },
     { id: "whitehousewar", name: "White House War", category: "EXPERIMENT / GAME", url: "https://whitehousewar-production.up.railway.app/" },
